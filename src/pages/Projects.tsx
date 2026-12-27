@@ -1,3 +1,4 @@
+import ClubProjects from '../components/ClubProjects';
 import React, { useState, useEffect } from 'react';
 import { getProjects } from '../services/api';
 import { Project } from '../types';
@@ -73,6 +74,8 @@ const Projects: React.FC = () => {
       </div>
     );
   }
+
+  if (!projects.length) return <ClubProjects />;
 
   return (
     <div className="bg-gray-50 min-h-screen">
