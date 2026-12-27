@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { RecentActivities } from './Activities';
 import { awardCount } from '../data/awards';
 import { fitness } from '../components/ClubProjects';
 
@@ -7,17 +8,17 @@ const Home: React.FC = () => {
   return (
     <div className="min-h-screen">
       {/* 히어로 섹션 */}
-      <section className="relative bg-gradient-to-br from-black via-gray-900 to-gray-800 text-white py-20 overflow-hidden">
+      <section className="relative bg-gradient-to-br from-black via-gray-900 to-gray-800 text-white py-10 sm:py-12 overflow-hidden">
         <div className="absolute inset-0 bg-black opacity-50"></div>
         <div className="relative z-10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               {/* 메인 로고 */}
-              <div className="mb-8">
+              <div>
                 <img 
                   src={`${process.env.PUBLIC_URL}/javice-logo-tp.png`}
                   alt="JAVICE 로고" 
-                  className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 mx-auto object-contain filter drop-shadow-2xl"
+                  className="w-44 h-44 md:w-56 md:h-56 mx-auto object-contain filter drop-shadow-2xl"
                 />
               </div>
               
@@ -26,6 +27,8 @@ const Home: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <RecentActivities />
 
       {/* 동아리 개요 */}
       <section className="py-16 bg-gradient-to-br from-gray-800 to-gray-900">

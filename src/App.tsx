@@ -7,6 +7,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 
+import Activities from './pages/Activities';
 import Awards from './pages/Awards';
 import ClubRoom from './pages/ClubRoom';
 import Projects from './pages/Projects';
@@ -21,6 +22,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
 
+            <Route path="/activities" element={<Activities />} />
             <Route path="/awards" element={<Awards />} />
             <Route path="/members" element={<Navigate to="/" replace />} />
             <Route path="/activity-gallery" element={<Navigate to="/awards" replace />} />

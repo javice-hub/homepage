@@ -34,6 +34,11 @@ const Footer: React.FC = () => {
             <ul className="space-y-2">
 
               <li>
+                <Link to="/activities" className="text-gray-300 hover:text-white transition-colors duration-200">
+                  최근 활동
+                </Link>
+              </li>
+              <li>
                 <Link to="/projects" className="text-gray-300 hover:text-white transition-colors duration-200">
                   프로젝트
                 </Link>

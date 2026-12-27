@@ -7,6 +7,7 @@ const Header: React.FC = () => {
 
   const navigation = [
     { name: '홈', path: '/' },
+    { name: '최근 활동', path: '/activities' },
     { name: '수상 내역', path: '/awards' },
     { name: '동아리방', path: '/clubroom' },
     { name: '프로젝트', path: '/projects' },
@@ -38,13 +39,13 @@ const Header: React.FC = () => {
           </div>
 
           {/* 데스크톱 네비게이션 */}
-          <nav className="hidden md:flex md:space-x-2 lg:space-x-8">
+          <nav className="hidden md:flex md:space-x-1 lg:space-x-6">
             {navigation.map((item) => (
               <Link
                 key={item.name}
                 to={item.path}
                 aria-current={isActivePath(item.path) ? 'page' : undefined}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 ${
+                className={`px-2 lg:px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 ${
                   isActivePath(item.path)
                     ? 'text-white bg-gradient-to-r from-gray-700 to-gray-800'
                     : 'text-gray-300 hover:text-white hover:bg-gray-800'
@@ -83,7 +84,7 @@ const Header: React.FC = () => {
                   key={item.name}
                   to={item.path}
                   aria-current={isActivePath(item.path) ? 'page' : undefined}
-                  className={`block px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 ${
+                  className={`block px-2 lg:px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 ${
                     isActivePath(item.path)
                       ? 'text-white bg-gradient-to-r from-gray-700 to-gray-800'
                       : 'text-gray-300 hover:text-white hover:bg-gray-800'
