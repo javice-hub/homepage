@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { awardCount } from '../data/awards';
 import { fitness } from '../components/ClubProjects';
 
 const Home: React.FC = () => {
@@ -14,7 +15,7 @@ const Home: React.FC = () => {
               {/* 메인 로고 */}
               <div className="mb-8">
                 <img 
-                  src={`${process.env.PUBLIC_URL}/homepage/javice-logo-tp.png`} 
+                  src={`${process.env.PUBLIC_URL}/javice-logo-tp.png`}
                   alt="JAVICE 로고" 
                   className="w-48 h-48 md:w-64 md:h-64 lg:w-72 lg:h-72 mx-auto object-contain filter drop-shadow-2xl"
                 />
@@ -45,7 +46,7 @@ const Home: React.FC = () => {
                 </p>
                 <p>
                   &nbsp;&nbsp;2023년 8월 창설된 이후, 단순한 웹 개발을 넘어서 세상을 바꿀 수 있는 무언가를 만들고자 하는 
-                  열정적인 멤버들과 함께 성장해왔습니다.
+                  열정적인 부원들과 함께 성장해왔습니다.
                 </p>
               </div>
             </div>
@@ -56,8 +57,8 @@ const Home: React.FC = () => {
                 <div className="text-gray-300">창설</div>
               </div>
               <div className="bg-gradient-to-br from-gray-700 to-gray-800 p-6 rounded-lg text-center border border-gray-600">
-                <div className="text-3xl font-bold text-white mb-2">20+</div>
-                <div className="text-gray-300">현재 멤버</div>
+                <div className="text-3xl font-bold text-white mb-2">{awardCount}건</div>
+                <div className="text-gray-300">수상·입상</div>
               </div>
             </div>
           </div>
@@ -174,9 +175,9 @@ const Home: React.FC = () => {
           <h2 className="text-3xl font-bold mb-8">수상과 창업</h2>
           <div className="grid md:grid-cols-2 gap-8">
             <div>
-              <h3 className="text-xl font-semibold mb-3">부원 개인·팀 수상 14건</h3>
+              <h3 className="text-xl font-semibold mb-3">부원 개인·팀 수상 {awardCount}건</h3>
               <p className="text-gray-300 leading-relaxed">SW 캡스톤 최우수상, 대한민국 SW융합 해커톤 우수상, 컴퓨터인공지능학부 작품경진대회 금상 등을 받았습니다.</p>
-              <a className="inline-block mt-4 text-blue-300 underline" href="https://github.com/javice-hub#부원-개인팀-수상-기록">전체 수상 기록 보기 →</a>
+              <Link className="inline-block mt-4 text-blue-300 underline" to="/awards">전체 수상 내역 보기 →</Link>
             </div>
             <div>
               <h3 className="text-xl font-semibold mb-3">창업 1건</h3>
@@ -193,12 +194,12 @@ const Home: React.FC = () => {
           <p className="text-xl text-gray-300 mb-8">
             JAVICE와 함께 웹개발의 새로운 세계를 경험해보세요
           </p>
-          <div className="space-x-4">
+          <div className="flex flex-wrap gap-4 justify-center">
             <Link
-              to="/members"
+              to="/projects"
               className="inline-block bg-gradient-to-r from-white to-gray-200 text-black px-8 py-3 rounded-lg font-semibold hover:from-gray-200 hover:to-gray-300 transition-all duration-200 shadow-lg"
             >
-              멤버 보기
+              프로젝트 보기
             </Link>
             <a
               href="https://instagram.com/javice_jbnu"
