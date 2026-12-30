@@ -26,15 +26,6 @@ export default function ClubProjects() {
             </dl>
           </section>
         ))}
-        <section aria-labelledby="individual-work">
-          <h2 id="individual-work" className="text-xl text-blue-300 font-bold mb-3">부원 개인의 외주 개발 경험</h2>
-          <p className="text-gray-300 mb-5">부원이 개인 자격으로 참여한 외주 사례입니다. 업체와 기관은 가명으로 표기했습니다.</p>
-          <ul className="grid sm:grid-cols-2 gap-x-8 border-t border-gray-500">
-            {["'O' 피트니스 센터", "'A' 광고대행업체", "'D' 산업부품 분야", "'M' 물류 분야", "'S' 설비 분야", "'L' 대학 연구실"].map(label => (
-              <li key={label} className="py-4 border-b border-gray-700 font-semibold">{label}</li>
-            ))}
-          </ul>
-        </section>
       </div>
     </div>
   );
