@@ -163,7 +163,7 @@ const Home: React.FC = () => {
               <div className="space-y-2 text-sm text-gray-300">
                 <p>자비스 웹 개발 특강 3회</p>
                 <p>채찍PT AI 특강 3회</p>
-                <p>김영봉 동문 취업 특강</p>
+                <p>동문 취업 특강</p>
                 <p>현업 선배 3인과 함께한 JAVICE ON AIR</p>
                 <p>전주솔내고 학생 대상 파이썬 특강</p>
               </div>
