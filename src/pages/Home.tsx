@@ -164,10 +164,9 @@ const Home: React.FC = () => {
               </div>
               <h3 className="text-xl font-semibold text-white mb-4 text-center">가치 창출</h3>
               <p className="text-gray-300 mb-6 text-center">
-                아웃소싱 Outsourcing을 통해 효과적이고 실질적인 기술 습득과 지속적인 성취감을 지향합니다.
+                부원들이 함께 서비스를 기획하고 개발하며 웹 개발을 배웁니다.
               </p>
               <div className="space-y-2 text-sm text-gray-300">
-                <p>• 연세대학교 금융공학연구실 LPPL 프로그램 외주 제작</p>
                 <p>• 유기적인 스터디 구성을 통한 상호 보완 시스템</p>
                 <p>(추가 예정)</p>
               </div>
