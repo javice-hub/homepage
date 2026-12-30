@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { RecentActivities } from './Activities';
 import { awardCount } from '../data/awards';
-import { fitness } from '../components/ClubProjects';
 
 const Home: React.FC = () => {
   return (
@@ -142,12 +141,12 @@ const Home: React.FC = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold text-white mb-4 text-center">팀 프로젝트와 외주 개발</h3>
-              <p className="text-gray-300 mb-6 leading-relaxed">{fitness}</p>
+              <h3 className="text-xl font-semibold text-white mb-4 text-center">부원 프로젝트</h3>
+              <p className="text-gray-300 mb-6 leading-relaxed">부원들이 동아리 운영과 학습에 필요한 서비스를 직접 기획하고 개발했습니다.</p>
               <div className="space-y-2 text-sm text-gray-300">
                 <p>동아리 일정·출석 관리 웹 앱</p>
                 <p>포모도로 학습 앱 이음</p>
-                <p>광고 매칭 서비스 애드킥</p>
+                <p>소모임 운영 웹 앱</p>
                 <p><Link className="text-blue-300 underline" to="/projects">프로젝트 전체 보기 →</Link></p>
               </div>
             </div>
@@ -184,7 +183,7 @@ const Home: React.FC = () => {
             </div>
             <div>
               <h3 className="text-xl font-semibold mb-3">창업 1건</h3>
-              <p className="text-gray-300">자비스 전임 회장이 소프트웨어 기업 바이코를 창업했습니다.</p>
+              <p className="text-gray-300">자비스 전임 회장이 소프트웨어 기업을 창업했습니다.</p>
             </div>
           </div>
         </div>
